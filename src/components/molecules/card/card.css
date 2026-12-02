@@ -1,0 +1,50 @@
+﻿/* Molecule: cards share a surface and expose content as BEM elements. */
+.card { overflow: hidden; border-radius: var(--radius-card); padding: var(--space-3); }
+.card__title, .card__large-title, .card__followers-title { font-weight: 500; letter-spacing: -0.055em; line-height: 0.9; }
+.card__title { font-size: clamp(1.55rem, 2.3vw, 2rem); }
+.card__large-title, .card__followers-title { font-size: clamp(1.9rem, 2.8vw, 2.5rem); }
+.card__description { font-size: 1.125rem; line-height: 1.12; }
+.card--hero { background: var(--color-purple); color: var(--color-white); text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: var(--space-4); }
+.card__hero-title { font-size: clamp(2.8rem, 4.3vw, 3.9rem); font-weight: 500; letter-spacing: -0.055em; line-height: 0.95; }
+.card__accent-yellow { color: var(--color-yellow); }
+.card__stars { width: 12rem; margin-top: var(--space-3); }
+.card__review-text { margin-top: var(--space-1); font-size: 1.125rem; }
+.card--accounts { background: var(--color-white); }
+.card__accounts-image { max-width: none; width: 19.75rem; margin-bottom: var(--space-2); filter: drop-shadow(0 0.4rem 0.7rem rgb(0 0 0 / 0.05)); }
+.card--consistent { background: var(--color-yellow); padding-bottom: 0; }
+.card__calendar-image { width: 13rem; margin-top: var(--space-2); }
+.card--schedule { background: var(--color-purple-light); display: flex; flex-direction: column; justify-content: center; gap: var(--space-3); padding-left: var(--space-4); padding-right: 0; }
+.card__schedule-image { max-width: none; width: 22rem; }
+.card__description--schedule { padding-right: var(--space-4); }
+.card--followers { background: var(--color-purple); color: var(--color-white); display: flex; align-items: center; gap: var(--space-2); }
+.card__followers-image { width: 46%; }
+.card--audience { background: var(--color-white); display: flex; flex-direction: column; align-items: flex-start; }
+.card__stat { font-size: 3.8rem; font-weight: 500; letter-spacing: -0.06em; line-height: 1; margin-bottom: var(--space-2); }
+.card__audience-image { width: 11rem; margin-top: auto; padding-top: var(--space-3); }
+.card--create { background: var(--color-yellow-light); display: flex; flex-direction: column; justify-content: center; gap: var(--space-3); padding: var(--space-4); }
+.card__accent-purple { color: var(--color-purple); }
+.card__create-image { width: 12rem; }
+.card--ai { background: var(--color-yellow); display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-3); }
+.card__ai-image { width: 100%; }
+@media (max-width: 46rem) {
+  .card { padding: var(--space-3); }
+  .card__title { font-size: 1.65rem; line-height: 0.95; }
+  .card__large-title { font-size: 2rem; }
+  .card--hero { padding: 2.5rem var(--space-4); }
+  .card__hero-title { font-size: clamp(2.8rem, 10vw, 3.6rem); }
+  .card--accounts { padding: var(--space-2); }
+  .card__accounts-image { width: 100%; margin-bottom: var(--space-2); }
+  .card--consistent { padding-bottom: 0; }
+  .card__calendar-image { width: 13rem; }
+  .card--schedule { align-items: center; text-align: center; gap: var(--space-3); padding: var(--space-4) var(--space-2); }
+  .card__schedule-image { width: 100%; max-width: 23rem; }
+  .card__description--schedule { padding: 0; max-width: 20rem; }
+  .card--followers { flex-direction: column; text-align: center; padding: var(--space-3) 3rem; gap: var(--space-4); }
+  .card__followers-image { width: min(100%, 14rem); }
+  .card__followers-title { font-size: 2rem; }
+  .card__audience-image { margin-top: var(--space-2); padding: 0; }
+  .card--create { gap: var(--space-3); }
+  .card--ai { align-items: flex-start; }
+  .card__ai-image { width: min(100%, 14rem); }
+}
+

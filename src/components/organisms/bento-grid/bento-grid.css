@@ -1,0 +1,16 @@
+﻿/* Organism: grid areas separate visual order from reading order. */
+.bento-grid { width: min(100% - 2rem, 70rem); margin-inline: auto; display: grid; gap: var(--space-4); grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: 20.25rem 3.75rem 11.75rem 15.375rem; grid-template-areas: "create hero hero schedule" "create accounts consistent schedule" "ai accounts consistent schedule" "ai audience followers followers"; }
+.card--hero { grid-area: hero; }
+.card--accounts { grid-area: accounts; }
+.card--consistent { grid-area: consistent; }
+.card--schedule { grid-area: schedule; }
+.card--followers { grid-area: followers; }
+.card--audience { grid-area: audience; }
+.card--create { grid-area: create; }
+.card--ai { grid-area: ai; }
+@media (min-width: 46.01rem) and (max-width: 65rem) {
+  .bento-grid { gap: var(--space-2); }
+}
+@media (max-width: 46rem) {
+  .bento-grid { width: min(100% - 2rem, 32rem); display: flex; flex-direction: column; gap: var(--space-4); }
+}
